@@ -14,7 +14,7 @@ const holidays2003 = {
   "5-1": { title: "Labor Day", desc: "Celebrating workers and labor movements.", img: "Labor Day.jpg" },
   "6-12": { title: "Independence Day", desc: "Marks Philippine independence from Spain in 1898.", img: "Independence Day.jpg" },
   "8-25": { title: "National Heroes Day", desc: "Honors all Filipino heroes who fought for the country’s freedom.", img: "National Heroes Day.jpg" },
-  "11-1": { title: "All Saints' Day", desc: "A day to honor all saints and deceased loved ones.", img: "ALL SAINTS DAY.jpg" },
+  "11-1": { title: "All Saints' Day", desc: "A day to honor all saints and deceased loved ones.", img: "All Saints Day.jpg" },
   "11-30": { title: "Bonifacio Day", desc: "Honors the birth of revolutionary leader Andrés Bonifacio.", img: "Bonifacio Day.jpg" },
   "12-25": { title: "Christmas Day", desc: "Celebration of the birth of Jesus Christ.", img: "Christmas Day.jpg" },
   "12-30": { title: "Rizal Day", desc: "Commemorates the execution of national hero José Rizal.", img: "Rizal Day.jpg" }
@@ -126,3 +126,4 @@ window.onclick = (e) => {
 
 
 document.addEventListener("DOMContentLoaded", () => createCalendar(2003));
+
